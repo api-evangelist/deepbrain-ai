@@ -64,5 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-DeepBrain AI is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://forgeglobal.com/deepbrain-ai_stock/
+DeepBrain AI provides the AI Studios platform, which enables businesses and educators to create videos using realistic AI avatars, AI‑generated dubbing in 70+ languages, and interactive conversational avatars. The service includes tools for text‑to‑video, product‑to‑video, and SCORM‑compatible training video creation, as well as deep‑fake detection and enterprise‑grade security features.
+
+**Areas:** AI Avatars · Video Generation · AI Dubbing · Interactive Avatar · Deepfake Detection · Enterprise AI Studio · SCORM Training
+
+## DeepBrain AI on APIs.io
+
+Everything profiled for DeepBrain AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/deepbrain-ai/](https://apis.io/providers/deepbrain-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [DeepBrain AI API](https://apis.io/apis/deepbrain-ai/deepbrain-ai-api-2/) — API documentation is hosted at https://docs.aistudios.com/ but no OpenAPI or other machine-readable contract was found.
+- [DeepBrain AI API](https://apis.io/apis/deepbrain-ai/deepbrain-ai-api/) — DeepBrain AI API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-30); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiOdinEditorProgressKeyResponse](https://apis.io/schemas/deepbrain-ai/deepbrain-ai-get-api-odin-editor-progress-key-response/)
+- [GetApiOdinEditorProjectKeyResponse](https://apis.io/schemas/deepbrain-ai/deepbrain-ai-get-api-odin-editor-project-key-response/)
+- [GetApiOdinV3EditorProgressKeyResponse](https://apis.io/schemas/deepbrain-ai/deepbrain-ai-get-api-odin-v3-editor-progress-key-response/)
+- [GetApiOdinV3EditorProjectKeyResponse](https://apis.io/schemas/deepbrain-ai/deepbrain-ai-get-api-odin-v3-editor-project-key-response/)
+- [PostApiOdinV3EditorProjectRequest](https://apis.io/schemas/deepbrain-ai/deepbrain-ai-post-api-odin-v3-editor-project-request/)
+- [PostApiOdinV3SimpleAudioRequest](https://apis.io/schemas/deepbrain-ai/deepbrain-ai-post-api-odin-v3-simple-audio-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Deepbrain Ai Context](https://apis.io/jsonld/deepbrain-ai/deepbrain-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [DeepBrain AI API Rules](https://apis.io/rules/deepbrain-ai/deepbrain-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [DeepBrain AI Authentication](https://apis.io/security/deepbrain-ai/deepbrain-ai-authentication/)
+- [DeepBrain AI Domain Security](https://apis.io/security/deepbrain-ai/deepbrain-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [DeepBrain AI Plans Pricing](https://apis.io/plans/deepbrain-ai/deepbrain-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.aistudios.com/)
+- [Documentation](https://docs.aistudios.com/)
+- [Getting started](https://docs.aistudios.com/1.3.x/aihuman/android-sdk/aiplayer/setup)
+- [Pricing](https://www.aistudios.com/pricing)
+- [Support](https://help.aistudios.com/)
+- [Blog](https://www.aistudios.com/blog)
+- [Terms of service](https://www.aistudios.com/terms-of-use)
+- [Privacy policy](https://www.aistudios.com/privacy-policy)
+- [GitHub](https://github.com/forgeglobal)
+
+## API Evangelist rating
+
+**Kin Score 58.8** — strong · rubric 0.27.0 · scored 2026-11-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 55.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.6 |
+| Developer ergonomics | 50.0 |
+| Access clarity | 73.2 |
+
+**Agent readiness 22.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 23.6** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/deepbrain-ai/](https://apis.io/providers/deepbrain-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for DeepBrain AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/deepbrain-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
